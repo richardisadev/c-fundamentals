@@ -5,6 +5,6 @@ int main(){
     printf("Enter the number of vowels you want to enter: ");
     scanf("%d", &n);
 
-    char *pvowels = (char *) malloc( n *sizeof(char));
+    char *pvowels = (char *) malloc( n * sizeof(char));
     
 }
