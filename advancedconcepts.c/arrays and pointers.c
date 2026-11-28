@@ -1,6 +1,10 @@
 #include<stdio.h>
 
-char name[50] = "Richard"; 
-char *pname = &name;
+int main(){
 
-printf("%p", *pname);
+    char name[50];
+    char *pname = name;
+
+    printf("%p", pname);
+
+}
