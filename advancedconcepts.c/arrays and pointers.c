@@ -1,7 +1,7 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-int main(){
+/*int main(){
     int nrows;
     int ncols;
 
@@ -19,7 +19,7 @@ int main(){
     //for each row we allocate the space for the given number of columns
 
     pvowels[0] = (char *) malloc(ncols * sizeof(char));
-    pvowels[1] = (char *) malloc(ncols * sizeof(char));
+    pvowels[1] = (char *) malloc(ncols * sizeof(char));*/
 
     //now lets run and get user input and then continue with the programm
 
@@ -38,7 +38,7 @@ int main(){
     pvowels[1][4] = 'e';*/
 
     //instead lets ask the user to input the vowels instead of inputing them ourselves
-    for(i = 0; i < nrows; i++){
+    /*for(i = 0; i < nrows; i++){
         for(j = 0; j < ncols; j++){
             printf("Enter another vowel here: ");
             scanf(" %c", &pvowels[i][j]);
@@ -62,4 +62,51 @@ int main(){
     return 0;
    
     
+}*/
+//to dynamically allocate an array first allocate the number of rows then allocate the number of columns
+
+//example let us dynamivally allocate memory for an array with two rows and five columns
+//first of all we allocate the rows memory dynamically
+
+int main(){
+    
+    int nrows;
+    int ncols;
+
+    //let us ask the user for the number of rows and columns their array will have
+    printf("Enter the number of rows youre array will have: ");
+    scanf("%d", &nrows);
+
+    printf("Enter the number of columns your array will have: ");
+    scanf("%d", &ncols);
+
+    //allocating memory dynamically for the individual rows
+    char **pvowels = (char **) malloc(nrows * sizeof(char));
+
+    //now for each row let us allocate memory dynamically for each column
+
+    pvowels[0] = (char *) malloc(ncols * sizeof(char));
+    pvowels[1] = (char *) malloc(ncols * sizeof(char));
+
+    //for each row we have dynamically allocated the size for the given number of columns
+
+    //let us now prompt the user to enter the vowels
+    //let me use a for loop for this instead of typing all the printf statements manually
+
+    for(int i = 0; i < nrows; i++){
+        for(int j = 0; j < ncols; j++){
+            printf("Enter a vowel here: ");
+            scanf(" %c", &pvowels[i][j]);
+        } 
+    }
+
+    //now let us print the vowels we got from the user
+    //i will use a for loop instead of manually typing all of them
+    for(int i = 0; i < nrows; i++){
+        for(int j = 0; j < ncols; j++){
+            printf("%c\n", pvowels[i][j]);
+        }
+    } 
+
+    return 0;
 }
