@@ -41,8 +41,9 @@ int main(){
     for(i = 0; i < nrows; i++){
         for(j = 0; j < ncols; j++){
             printf("Enter another vowel here: ");
-            scanf("%c", &pvowels[i][j]);
+            scanf(" %c", &pvowels[i][j]);
         }
+        
     }
 
 
