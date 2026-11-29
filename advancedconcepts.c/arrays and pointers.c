@@ -68,7 +68,7 @@
 //example let us dynamivally allocate memory for an array with two rows and five columns
 //first of all we allocate the rows memory dynamically
 
-/*int main(){
+int main(){
     
     int nrows;
     int ncols;
@@ -114,7 +114,7 @@
         free(pvowels);
 
     return 0;
-}*/
+}
 
 //lets say for example that our array had varying number of columns in the individual rows
 //the way we go about that is as follows
@@ -132,4 +132,12 @@ int main(){
     pnumbers[1] = (char *) malloc(2 * sizeof(char));
     pnumbers[2] = (char *) malloc(3 * sizeof(char));
 
+    //we have now succedfully allocated memory 
+    //the only thing left is now to free the memory
+
+    for(int i = 0; i < 3; i++){
+        free(pnumbers[i]);
+    }
+
+    free(pnumbers);
 }
