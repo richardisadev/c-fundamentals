@@ -108,9 +108,28 @@
             printf("%c\n", pvowels[i][j]);
         }
     } 
+        free(pvowels[0]);
+        free(pvowels[1]);
+
+        free(pvowels);
 
     return 0;
 }*/
 
 //lets say for example that our array had varying number of columns in the individual rows
 //the way we go about that is as follows
+
+int main(){
+
+    int **pnumbers;
+
+    //let us first of all allocate memory for our three rows
+    pnumbers = (char **) malloc(3 * sizeof(char));
+
+    //for the individual rows let us allocate memory dynamically for the number of columns they contain
+
+    pnumbers[0] = (char *) malloc(1 * sizeof(char));
+    pnumbers[1] = (char *) malloc(2 * sizeof(char));
+    pnumbers[2] = (char *) malloc(3 * sizeof(char));
+
+}
