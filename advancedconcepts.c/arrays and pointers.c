@@ -53,6 +53,10 @@ int main(){
         }
     }
 
+    free(pvowels[0]);
+    free(pvowels[1]);
+
+    free(pvowels);
 
 
     return 0;
