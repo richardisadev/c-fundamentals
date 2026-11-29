@@ -2,7 +2,7 @@
 #include<stdlib.h>
 
 int main(){
-    int n = 5;
+    /*int n = 5;
     char *pvowels = (char *) malloc(n * sizeof(char));
     
     pvowels[0] = 'A';
@@ -16,7 +16,10 @@ int main(){
     }
 
     printf("\n");
-    free(pvowels);
+    free(pvowels);*/
+    int numbers [10] = {10,20,30,40,50,60,70,80,90,100};
+    
+    printf("the seventh element in the array is %d\n", numbers[6]);
 
    
     
