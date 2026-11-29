@@ -68,7 +68,7 @@
 //example let us dynamivally allocate memory for an array with two rows and five columns
 //first of all we allocate the rows memory dynamically
 
-int main(){
+/*int main(){
     
     int nrows;
     int ncols;
@@ -97,6 +97,7 @@ int main(){
         for(int j = 0; j < ncols; j++){
             printf("Enter a vowel here: ");
             scanf(" %c", &pvowels[i][j]);
+            //remember to put a space before the %c to prevent a buffer overflow
         } 
     }
 
@@ -109,4 +110,7 @@ int main(){
     } 
 
     return 0;
-}
+}*/
+
+//lets say for example that our array had varying number of columns in the individual rows
+//the way we go about that is as follows
