@@ -8,7 +8,7 @@ int multiply(int x, int y);
 
 int multiply(int x, int y){
     if(x == 1){
-        return 4;
+        return y;
     }
     else if(x > 1){
         return (y + multiply(x - 1, y));
