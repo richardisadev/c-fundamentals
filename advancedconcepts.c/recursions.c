@@ -4,7 +4,7 @@
 #include<stdbool.h>
 
 
-int multiply(int x, int y);
+/*int multiply(int x, int y);
 
 int multiply(int x, int y){
     if(x == 1){
@@ -19,4 +19,4 @@ int multiply(int x, int y){
 
 int main(){
 printf("3 times 5 = %d", multiply(3, 5));
-}
+}*/
