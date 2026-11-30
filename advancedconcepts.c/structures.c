@@ -16,3 +16,4 @@ int main(){
     printf("%.2f\n", student.gpa);
     printf("%s", (student.isFullTime) ? "Yes" : "No");
 }
+//Richard is a Developer in Cloud and devops using CI/CD and AWS  to automate everything
