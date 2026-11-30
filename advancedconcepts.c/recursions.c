@@ -38,7 +38,7 @@ int factorial(int n){
 int main(){
     //get input from the user on the number they want to get the factorial of
     int n;
-    printf("Enter the nuber you want to get the factorial multiplication of: ");
+    printf("Enter the number you want to get the factorial multiplication of: ");
     scanf("%d", &n);
 
     //lets now print the result while still calling the function in the same printf statement
