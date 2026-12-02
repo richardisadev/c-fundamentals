@@ -92,5 +92,5 @@ int main(){
     head->next = current;
 
     printf("%s is %d years old\n", head->name, head->age);
-    printf("%s is %d years old", head->next->name, head->next->age);
+    printf("%s is %d years old\n", head->next->name, head->next->age);
 }
