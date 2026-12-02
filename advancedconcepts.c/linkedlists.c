@@ -44,16 +44,17 @@ int main(){
 
     strcpy(head->name,"Richard");
     head->age = 19;
-    head->ptr = NULL;
+   
 
     struct node *next = NULL;
     next = (struct node *) malloc(sizeof(struct node));
+    head->ptr = &next;
     
     strcpy(next->name, "Sandy");
     next->age = 17;
     next->ptr = NULL;
 
-    head->ptr = &next;
+    
 
     printf("%s is %d years old\n", head->name, head->age);
     printf("%s is %d years old",head->ptr->name,head->ptr->age);
