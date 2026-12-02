@@ -1,7 +1,8 @@
 #include<stdio.h>
 #include<string.h>
+#include<stdlib.h>
 
- struct code{
+/*struct code{
     char name[50];
     int age;
     struct code *ptr;
@@ -28,4 +29,33 @@ int main(){
 
 
     
+}*/
+
+struct node{
+    char name[50];
+    int age;
+    struct node *ptr;
+};
+
+int main(){
+
+    struct node *head = NULL;
+    head = (struct node *) malloc(sizeof(struct node));
+
+    strcpy(head->name,"Richard");
+    head->age = 19;
+    head->ptr = NULL;
+
+    struct node *next = NULL;
+    next = (struct node *) malloc(sizeof(struct node));
+    
+    strcpy(next->name, "Sandy");
+    next->age = 17;
+    next->ptr = NULL;
+
+    head->ptr = &next;
+
+    printf("%s is %d years old\n", head->name, head->age);
+    printf("%s is %d years old",head->ptr->name,head->ptr->age);
+
 }
