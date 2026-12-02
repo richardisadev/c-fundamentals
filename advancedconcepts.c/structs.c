@@ -16,7 +16,7 @@ void printstudent(student student);
 int main(){
 
     student student1 = {"Richard", 19, 4.5, false};
-    student student2 = {};
+    student student2;
 
     strcpy(student2.name, "sandy");
     student2.age = 21;
