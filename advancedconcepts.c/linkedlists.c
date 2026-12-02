@@ -66,22 +66,22 @@ int main(){
 //other complex data structures such as linked trees
 //a node consists of multiple sets of  values and a pointer for a single linked list
 
-struct node{
+typedef struct node{
     char name[50];
     int age;
-    struct node *ptr;
-};
+    struct node *next;
+}node_t;
 
 int main(){
     //we must create a pointer to store the memory location for our node
     //we will use the malloc function to allocate space for the node we create
 
-    struct node *head = NULL;
-    head = (struct node *) malloc(sizeof(struct node));
+    node_t *head = NULL;
+    head = (node_t *) malloc(sizeof(node_t));
 
     strcpy(head->name, "Richard");
     head->age = 19;
-    head->ptr = NULL;
+    head->next = NULL;
 
     printf("%s is %d years old", head->name, head->age);
 }
