@@ -31,7 +31,7 @@ int main(){
     
 }*/
 
-struct node{
+/*struct node{
     char name[50];
     int age;
     struct node *ptr;
@@ -59,4 +59,29 @@ int main(){
     printf("%s is %d years old\n", head->name, head->age);
     printf("%s is %d years old",head->ptr->name,head->ptr->age);
 
+}*/
+
+//first of all let me focus on creating a node in C programming language
+//a node is a self-referential structure that serves as a building block for 
+//other complex data structures such as linked trees
+//a node consists of multiple sets of  values and a pointer for a single linked list
+
+struct node{
+    char name[50];
+    int age;
+    struct node *ptr;
+};
+
+int main(){
+    //we must create a pointer to store the memory location for our node
+    //we will use the malloc function to allocate space for the node we create
+
+    struct node *head = NULL;
+    head = (struct node *) malloc(sizeof(struct node));
+
+    strcpy(head->name, "Richard");
+    head->age = 19;
+    head->ptr = NULL;
+
+    printf("%s is %d years old", head->name, head->age);
 }
