@@ -29,6 +29,7 @@ typedef struct{
 int main(){
 
     student student1;
+    
     strcpy(student1.name, "Sandy");
     student1.age = 32;
     student1.gpa = 4.2;
