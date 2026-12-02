@@ -89,8 +89,19 @@ int main(){
     current->age = 28;
     current->next = NULL;
 
+    node_t *current2 = NULL;
+    current2 = (node_t *) malloc(sizeof(node_t));
+    strcpy(current2->name, "Carolyne");
+    current2->age = 16;
+    current2->next = NULL;
+
+    
+
     head->next = current;
+    current->next= current2;
 
     printf("%s is %d years old\n", head->name, head->age);
     printf("%s is %d years old\n", head->next->name, head->next->age);
+    printf("%s is %d years old\n", current->next->name, current->next->age);
+
 }
