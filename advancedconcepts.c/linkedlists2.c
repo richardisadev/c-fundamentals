@@ -72,7 +72,8 @@ void count_of_nodes(node_t *head){
     //if the first condition is met, we create a pointer that will hold the value stored in head
     //we can now use this pointer to traverse the list since we have access to the first node
 
-    node_t *ptr = head;
+    node_t *ptr = NULL;
+    ptr = head;
     while(head != NULL){
         count++;
         ptr = ptr->next;
