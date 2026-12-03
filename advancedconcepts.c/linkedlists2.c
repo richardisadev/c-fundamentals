@@ -36,6 +36,9 @@ int main(){
 
     head->next->next = current;
 
+     current = (node_t *) malloc(sizeof(node_t));
+    strcpy(current->name, "Mark");
+
     printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->name, head->age, head->gpa);
     printf("\n");
     printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->name, head->next->age, head->next->gpa);
