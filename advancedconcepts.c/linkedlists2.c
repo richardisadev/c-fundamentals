@@ -48,13 +48,13 @@ int main(){
 
 
 
-    printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->name, head->age, head->gpa);
+    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->name, head->age, head->gpa);
     printf("\n");
-    printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->name, head->next->age, head->next->gpa);
+    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->name, head->next->age, head->next->gpa);
     printf("\n");
-    printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->next->name, head->next->next->age, head->next->next->gpa);
+    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->next->name, head->next->next->age, head->next->next->gpa);
     printf("\n");
-    printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->next->next->name, head->next->next->next->age, head->next->next->next->gpa);
+    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->next->next->name, head->next->next->next->age, head->next->next->next->gpa);
 
 
     count_of_nodes(head);
@@ -79,5 +79,5 @@ void count_of_nodes(node_t *head){
         ptr = ptr->next;
     }
 
-    printf("%d", count);
+    printf("Your linked list has %d nodes", count);
 }
