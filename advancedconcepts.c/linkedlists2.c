@@ -57,7 +57,26 @@ int main(){
     printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->next->next->name, head->next->next->next->age, head->next->next->next->gpa);
 
 
-    
+    count_of_nodes(head);
 
 
+}
+
+void count_of_nodes(node_t *head){
+    int count = 0;
+
+    if(head == NULL){
+        printf("This list is empty");
+    }
+
+    //if the first condition is met, we create a pointer that will hold the value stored in head
+    //we can now use this pointer to traverse the list since we have access to the first node
+
+    node_t *ptr = head;
+    while(head != NULL){
+        count++;
+        ptr = ptr->next;
+    }
+
+    printf("%d", count);
 }
