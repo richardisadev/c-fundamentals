@@ -59,6 +59,13 @@ int main(){
 
     count_of_nodes(head);
 
+    current = head;
+    while (current != NULL) {
+        node_t *next = current->next;
+        free(current);
+        current = next;
+    }
+
 
 }
 
