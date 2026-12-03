@@ -9,6 +9,8 @@ typedef struct node{
     struct node *next;
 }node_t;
 
+void count_of_nodes(node_t *head);
+
 int main(){
     //let us create a pointer to store the memory address of our first node
     //we will use this pointer to access the members of the node
