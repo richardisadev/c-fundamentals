@@ -51,6 +51,7 @@ int main(){
     printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->name, head->next->age, head->next->gpa);
     printf("\n");
     printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->next->name, head->next->next->age, head->next->next->gpa);
+    printf("\n");
     printf("NAME: %s\n AGE: %d\n GPA: %.2f\n", head->next->next->next->name, head->next->next->next->age, head->next->next->next->gpa);
 
 
