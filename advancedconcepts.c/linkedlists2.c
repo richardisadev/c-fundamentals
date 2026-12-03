@@ -55,7 +55,7 @@ int main(){
     printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->next->name, head->next->next->age, head->next->next->gpa);
     printf("\n");
     printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->next->next->name, head->next->next->next->age, head->next->next->next->gpa);
-
+    printf("\n");
 
     count_of_nodes(head);
 
