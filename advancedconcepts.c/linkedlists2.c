@@ -74,7 +74,7 @@ void count_of_nodes(node_t *head){
 
     node_t *ptr = NULL;
     ptr = head;
-    while(head != NULL){
+    while(ptr != NULL){
         count++;
         ptr = ptr->next;
     }
