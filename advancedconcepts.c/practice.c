@@ -55,10 +55,9 @@ void print_nodes(nodet *head){
         printf("This list is empty");
     }
     nodet *ptr = head;
-    
+
     while(ptr != NULL){
         printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", ptr->name, ptr->age, ptr->gpa);
-        printf("\n");
         ptr = ptr->next;
     }
 }
