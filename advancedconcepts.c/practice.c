@@ -22,7 +22,8 @@ int main(){
     head->next = NULL;
     //this is my first node
 
-    nodet *current =(nodet *) malloc(sizeof(nodet));
+    nodet *current = NULL;
+    current = (nodet *) malloc(sizeof(nodet));
 
     strcpy(current->name, "Mary");
     current->age = 12;
@@ -32,6 +33,7 @@ int main(){
 
     head->next = current;
 
+    current = (nodet *) malloc(sizeof(nodet));
     strcpy(current->name, "Neymar");
     current->age = 34;
     current->gpa = 3.5;
