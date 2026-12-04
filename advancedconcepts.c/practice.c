@@ -67,3 +67,17 @@ void print_nodes(nodet *head){
         ptr = ptr->next;
     }
 }
+
+void count_of_nodes(nodet *head){
+    int count;
+    if(head == NULL){
+        printf("This list is empty");
+    }
+
+    nodet *ptr = head;
+    while(head !=NULL){
+        count++;
+        ptr = ptr->next;
+        printf("Number of nodes: %d\n", count);
+    }
+}
