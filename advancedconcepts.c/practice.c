@@ -42,11 +42,14 @@ int main(){
 
     head->next->next = current;
 
+    current = (nodet *) malloc(sizeof(nodet));
     strcpy(current->name, "Messi");
     current->age = 39;
     current->gpa = 3.4;
     current->next = NULL;
     //this is my fourth node
+
+    head->next->next->next = current;
 
     print_nodes(head);
 
