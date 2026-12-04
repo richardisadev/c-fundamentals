@@ -50,13 +50,8 @@ int main(){
 
     void print_nodes(head);
 
-
-
-
-
-
-
 }
+
 void print_nodes(nodet *head){
     if(head == NULL){
         printf("This list is empty");
