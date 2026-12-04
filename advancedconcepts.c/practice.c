@@ -48,7 +48,7 @@ int main(){
 
     head->next->next->next = NULL;
 
-    void print_nodes(head);
+     print_nodes(head);
 
 }
 
