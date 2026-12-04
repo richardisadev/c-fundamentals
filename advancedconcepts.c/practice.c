@@ -79,6 +79,6 @@ void count_of_nodes(nodet *head){
     while(head !=NULL){
         count++;
         ptr = ptr->next;
-        printf("Number of nodes: %d\n", count);
     }
+    printf("Number of nodes: %d\n", count);
 }
