@@ -52,6 +52,7 @@ int main(){
     head->next->next->next = current;
 
     print_nodes(head);
+    count_of_nodes(head);
 
 }
 
