@@ -10,6 +10,7 @@ typedef struct node{
 }node_t;
 
 void count_of_nodes(node_t *head);
+void print_members(node_t *head);
 
 int main(){
     //let us create a pointer to store the memory address of our first node
@@ -46,17 +47,7 @@ int main(){
 
     head->next->next->next= current;
 
-
-
-    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->name, head->age, head->gpa);
-    printf("\n");
-    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->name, head->next->age, head->next->gpa);
-    printf("\n");
-    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->next->name, head->next->next->age, head->next->next->gpa);
-    printf("\n");
-    printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", head->next->next->next->name, head->next->next->next->age, head->next->next->next->gpa);
-    printf("\n");
-
+    print_members(head);
     count_of_nodes(head);
 
     current = head;
@@ -67,6 +58,17 @@ int main(){
     }
 
 
+}
+
+void print_members(node_t *head){
+    if(head == NULL){
+        printf("This list is empty");
+    }
+    node_t *ptr = head;
+    while(ptr != NULL){
+        printf("NAME: %s\nAGE: %d\nGPA: %f\n", ptr->name, ptr->age, ptr->gpa);
+        ptr = ptr->next;
+    }
 }
 
 void count_of_nodes(node_t *head){
