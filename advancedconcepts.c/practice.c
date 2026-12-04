@@ -22,7 +22,7 @@ int main(){
     head->next = NULL;
     //this is my first node
 
-    nodet *current = malloc(sizeof(nodet));
+    nodet *current =(nodet *) malloc(sizeof(nodet));
 
     strcpy(current->name, "Mary");
     current->age = 12;
@@ -46,9 +46,7 @@ int main(){
     current->next = NULL;
     //this is my fourth node
 
-    head->next->next->next = NULL;
-
-     print_nodes(head);
+    print_nodes(head);
 
 }
 
@@ -59,6 +57,7 @@ void print_nodes(nodet *head){
     nodet *ptr = head;
     while(ptr != NULL){
         printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", ptr->name, ptr->age, ptr->gpa);
+        printf("\n");
         ptr = ptr->next;
     }
 }
