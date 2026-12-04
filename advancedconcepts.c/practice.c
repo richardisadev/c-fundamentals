@@ -44,7 +44,12 @@ int main(){
     //this is my third node
 
     head->next->next = current;
-    
+
+    strcpy(current->name, "Messi");
+    current->age = 39;
+    current->gpa = 3.4;
+    current->next = NULL;
+    //this is my fourth node
 
 
 
