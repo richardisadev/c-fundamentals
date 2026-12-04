@@ -70,7 +70,7 @@ void print_nodes(nodet *head){
 }
 
 void count_of_nodes(nodet *head){
-    int count;
+    int count = 0;
     if(head == NULL){
         printf("This list is empty");
     }
