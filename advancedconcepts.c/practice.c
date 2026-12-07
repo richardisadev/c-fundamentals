@@ -1,11 +1,13 @@
 #include<stdio.h>
 #include<stdlib.h>
 #include<string.h>
+#include<stdbool.h>
 
 typedef struct node{
     char name[50];
     int age;
     float gpa;
+    bool isFullTime;
     struct node *next;
 }nodet;
 
@@ -19,6 +21,7 @@ int main(){
     strcpy(head->name, "Annica");
     head->age = 18;
     head->gpa = 2.1;
+    head->isFullTime = true;
     head->next = NULL;
     //this is my first node
 
@@ -29,6 +32,7 @@ int main(){
     current->age = 12;
     current->gpa = 2.7;
     current->next = NULL;
+    current->isFullTime = false;
     //this is my second node
 
     head->next = current;
@@ -37,6 +41,7 @@ int main(){
     strcpy(current->name, "Neymar");
     current->age = 34;
     current->gpa = 3.5;
+    current->isFullTime = true;
     current->next = NULL;
     //this is my third node
 
@@ -46,6 +51,7 @@ int main(){
     strcpy(current->name, "Messi");
     current->age = 39;
     current->gpa = 3.4;
+    current->isFullTime = false;
     current->next = NULL;
     //this is my fourth node
 
@@ -70,7 +76,7 @@ void print_nodes(nodet *head){
     nodet *ptr = head;
     
     while(ptr != NULL){
-        printf("NAME: %s\nAGE: %d\nGPA: %.2f\n", ptr->name, ptr->age, ptr->gpa);
+        printf("NAME: %s\nAGE: %d\nGPA: %.2f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "Yes" : "No");
         printf("\n");
         ptr = ptr->next;
     }
