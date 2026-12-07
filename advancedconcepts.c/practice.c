@@ -64,8 +64,9 @@ int main(){
     while(current != NULL){
         nodet *next = current->next;
         free(current);
-        current = current->next;
-    }    
+        current = next;
+    }
+    head = NULL; 
 }
 
 void print_nodes(nodet *head){
