@@ -56,18 +56,16 @@ int main(){
     //this is my fourth node
 
     head->next->next->next = current;
-    
+
+    print_nodes(head);
+    count_of_nodes(head);
+
     current = head;
     while(current != NULL){
         nodet *next = current->next;
         free(current);
         current = current->next;
-    }
-
-    print_nodes(head);
-    count_of_nodes(head);
-
-    
+    }    
 }
 
 void print_nodes(nodet *head){
@@ -100,4 +98,4 @@ void count_of_nodes(nodet *head){
    
 
 
-//to free the individual nodes
+
