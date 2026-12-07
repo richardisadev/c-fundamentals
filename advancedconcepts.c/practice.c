@@ -56,8 +56,10 @@ int main(){
     //this is my fourth node
 
     head->next->next->next = current;
+    
     current = head;
     while(current != NULL){
+        nodet *next = current->next;
         free(current);
         current = current->next;
     }
