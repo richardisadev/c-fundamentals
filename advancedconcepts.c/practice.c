@@ -59,7 +59,7 @@ int main(){
 
     print_nodes(head);
     count_of_nodes(head);
-
+    //this part frees all the space we allocated in memory after the programm runs
     current = head;
     while(current != NULL){
         nodet *next = current->next;
