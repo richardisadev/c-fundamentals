@@ -63,9 +63,9 @@ void count_of_nodes(nodet *head){
         printf("This node is empty");
     }
     int count = 0;
-    while(head != NULL){
+    nodet *ptr = head;
+    while(ptr != NULL){
         count++;
-        nodet *ptr = head;
         ptr = ptr->next;
     }
     printf("Total number of nodes: %d\n", count);
