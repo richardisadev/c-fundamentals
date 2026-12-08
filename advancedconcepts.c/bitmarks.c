@@ -1,0 +1,47 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<stdbool.h>
+#include<string.h>
+
+typedef struct node{
+    char name[50];
+    int age;
+    float gpa;
+    bool isFullTime;
+}nodet;
+
+void print_nodes(nodet *head);
+void count_of_nodes(nodet *head);
+
+int main(){
+
+    nodet *head = malloc(sizeof(nodet));
+
+    strcpy(head->name, "Meghan");
+    head->age = 17;
+    head->gpa = 4.5;
+    head->isFullTime = false;
+
+    nodet *current = malloc(sizeof(nodet));
+
+    strcpy(current->name, "Richard");
+    current->age = 19;
+    current->gpa = 4.2;
+    current->isFullTime = true;
+
+    current = malloc(sizeof(nodet));
+    strcpy(current->name, "Wallen");
+    current->age = 18;
+    current->gpa = 4.0;
+    current->isFullTime = false;
+
+}
+void print_nodes(nodet *head){
+    if(head == NULL){
+        printf("This list is empty");
+    }
+    nodet *ptr = head;
+    while(ptr != NULL){
+        printf("NAME: %s\nAGE: %d\nGPA: %f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "YES" : "NO");
+    }
+}
