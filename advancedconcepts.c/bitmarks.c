@@ -8,6 +8,7 @@ typedef struct node{
     int age;
     float gpa;
     bool isFullTime;
+    struct node *next;
 }nodet;
 
 void print_nodes(nodet *head);
@@ -21,6 +22,7 @@ int main(){
     head->age = 17;
     head->gpa = 4.5;
     head->isFullTime = false;
+    head->next = NULL; 
 
     nodet *current = malloc(sizeof(nodet));
 
@@ -28,12 +30,19 @@ int main(){
     current->age = 19;
     current->gpa = 4.2;
     current->isFullTime = true;
+    current->next = NULL;
+    head->next = current; 
+
 
     current = malloc(sizeof(nodet));
     strcpy(current->name, "Wallen");
     current->age = 18;
     current->gpa = 4.0;
     current->isFullTime = false;
+    current->next = NULL;
+    head->next->next= current; 
+
+
 
 }
 void print_nodes(nodet *head){
@@ -43,5 +52,6 @@ void print_nodes(nodet *head){
     nodet *ptr = head;
     while(ptr != NULL){
         printf("NAME: %s\nAGE: %d\nGPA: %f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "YES" : "NO");
+        ptr = ptr->next;
     }
 }
