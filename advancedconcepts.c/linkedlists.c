@@ -2,7 +2,7 @@
 #include<string.h>
 #include<stdlib.h>
 
-struct code{
+/*struct code{
     char name[50];
     int age;
     struct code *ptr;
@@ -96,4 +96,4 @@ int main(){
     printf("%s is %d years old\n", head->next->name, head->next->age);
     printf("%s is %d years old\n", current->next->name, current->next->age);
 
-}
+}*/
