@@ -42,7 +42,8 @@ int main(){
     current->next = NULL;
     head->next->next= current; 
 
-
+    print_nodes(head);
+    
 
 }
 void print_nodes(nodet *head){
@@ -51,7 +52,8 @@ void print_nodes(nodet *head){
     }
     nodet *ptr = head;
     while(ptr != NULL){
-        printf("NAME: %s\nAGE: %d\nGPA: %f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "YES" : "NO");
+        printf("NAME: %s\nAGE: %d\nGPA: %.2f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "YES" : "NO");
+        printf("\n");
         ptr = ptr->next;
     }
 }
