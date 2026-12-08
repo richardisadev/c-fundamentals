@@ -43,7 +43,7 @@ int main(){
     head->next->next= current; 
 
     print_nodes(head);
-    
+    count_of_nodes(head);
 
 }
 void print_nodes(nodet *head){
