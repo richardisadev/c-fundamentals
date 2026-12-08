@@ -52,6 +52,7 @@ int main(){
         current = next;
     }
     head = NULL;
+    //prevents a dangling pointer
 
 }
 void print_nodes(nodet *head){
