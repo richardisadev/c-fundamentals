@@ -48,6 +48,8 @@ int main(){
     current->gpa = 4.1;
     current->isFullTime = false;
     current->next = NULL;
+    head->next->next->next= current; 
+
 
     print_nodes(head);
     count_of_nodes(head);
