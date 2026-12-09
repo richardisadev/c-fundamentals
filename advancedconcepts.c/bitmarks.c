@@ -42,6 +42,12 @@ int main(){
     current->next = NULL;
     head->next->next= current; 
 
+    current = malloc(sizeof(nodet));
+    strcpy(current->name,"Anne");
+    current->age = 46;
+    current->gpa = 4.1;
+    current->next = NULL;
+
     print_nodes(head);
     count_of_nodes(head);
 
