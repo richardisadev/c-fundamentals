@@ -15,13 +15,8 @@ void print_nodes(nodet *head);
 void count_of_nodes(nodet *head);
 
 int main(){
-
-    int nodes;
-    printf("Enter the number of nodes that your list will have: ");
-    scanf("%d", &nodes);
-    nodet *head = malloc(sizeof(nodet));
-
-    
+   
+    nodet *head = (nodet *)malloc(sizeof(nodet));
 
     strcpy(head->name, "Meghan");
     head->age = 17;
