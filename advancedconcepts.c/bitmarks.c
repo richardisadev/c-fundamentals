@@ -46,6 +46,7 @@ int main(){
     strcpy(current->name,"Anne");
     current->age = 46;
     current->gpa = 4.1;
+    current->isFullTime = false;
     current->next = NULL;
 
     print_nodes(head);
