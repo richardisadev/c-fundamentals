@@ -35,5 +35,21 @@ int main(){
     //we will also use the pointer to access the node and store values inside the memory allocated to that pointer
 
     student *current = malloc(sizeof(student));
-    stud
+    strcpy(current->name, "Bro code");
+    current->age = 25;
+    current->gpa = 4.3;
+    current->isFullTime = false;
+
+    //update the memory address stored in the next pointer variable to the memory address of the second node
+    head->next = current;
+
+    //instead of creating a pointer for each node we can use the current pointer to store the memory address of the 
+    //subsequent nodes
+
+    current = malloc(sizeof(student));
+    strcpy(current->name, "Bro code");
+    current->age = 25;
+    current->gpa = 4.3;
+    current->isFullTime = false;
+
 }
