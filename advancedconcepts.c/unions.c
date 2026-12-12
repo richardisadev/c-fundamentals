@@ -14,3 +14,21 @@ typedef struct node{
     bool isFullTime;
     struct node *next;
 }student;
+
+int main(){
+
+    //create a pointer called name that will store the memory address of our first node
+    //the memory address will be returned by the malloc function and stored in the pointer vaiable we created
+
+    student *head = malloc(sizeof(student));
+    //now lets us the head pointer to a access the memory allocated to our first node
+    //we are going to store some values inside of that  memory
+
+    strcpy(head->name, " Richard");
+    head->age = 19;
+    head->gpa = 4.2;
+    head->isFullTime = true;
+    head->next = NULL;
+
+    //
+}
