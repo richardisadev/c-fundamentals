@@ -47,6 +47,7 @@ int main(){
     current->age = 60;
     current->gpa = 4.1;
     current->isFullTime = true;
+    current->next = NULL;
 
     head->next->next->next= current;
     print_nodes(head);
@@ -59,6 +60,7 @@ void print_nodes(student *head){
     student *ptr = head;
     while(ptr != NULL){
         printf("NAME: %s\nAGE: %d\nGPA: %.2f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "Yes" : "No");
+        printf("\n");
         ptr = ptr->next;
     }
 }
