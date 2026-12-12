@@ -14,6 +14,7 @@ typedef struct node{
 }student;
 
 void print_nodes(student *head);
+void count_of_nodes(student *head);
 
 int main(){
 
@@ -63,4 +64,11 @@ void print_nodes(student *head){
         printf("\n");
         ptr = ptr->next;
     }
+}
+
+void count_of_nodes(student *head){
+    if(head == NULL){
+        printf("This node is empty");
+    }
+    
 }
