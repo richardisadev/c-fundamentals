@@ -15,6 +15,7 @@ typedef struct node{
 
 void print_nodes(student *head);
 void count_of_nodes(student *head);
+void free_nodes(student *head);
 
 int main(){
 
@@ -55,14 +56,9 @@ int main(){
     head->next->next->next= current;
     print_nodes(head);
     count_of_nodes(head);
+    free_nodes(head);
 
-    current = head;
-    while(current != NULL){
-        student *next = current->next;
-        free(current);
-        current = next;
-    }
-    head = NULL; 
+   
 
 }
 void print_nodes(student *head){
@@ -88,4 +84,14 @@ void count_of_nodes(student *head){
         ptr = ptr->next;
     }
     printf("The total number of nodes is %d\n", count);
+}
+void free_nodes(student *head){
+    student *current;
+    current = head;
+    while(current != NULL){
+        student *next = current->next;
+        free(current);
+        current = next;
+    }
+    head = NULL; 
 }
