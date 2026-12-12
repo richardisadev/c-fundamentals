@@ -100,10 +100,11 @@ void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTim
     student *ptr;
     student *temp = (student *)malloc(sizeof(student));
 
-    temp->name[50] = name;
+    strcpy(temp->name, "Eve");
     temp->age = age;
     temp->gpa = gpa;
     temp->isFullTime = isFullTime;
+    temp->next = NULL; 
 
     ptr = head;
     while(ptr->next != NULL){
