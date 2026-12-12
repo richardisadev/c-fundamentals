@@ -20,7 +20,7 @@ int main(){
 
     student *head =malloc(sizeof(student));
     
-    strcpy(head->name, " Richard");
+    strcpy(head->name, "Richard");
     head->age = 19;
     head->gpa = 4.2;
     head->isFullTime = true;
@@ -31,6 +31,7 @@ int main(){
     current->age = 25;
     current->gpa = 4.3;
     current->isFullTime = false;
+    current->next = NULL;
 
     head->next = current;
 
@@ -39,6 +40,7 @@ int main(){
     current->age = 30;
     current->gpa = 4.8;
     current->isFullTime = false;
+    current->next = NULL;
 
     head->next->next = current;
     
