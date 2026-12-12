@@ -58,8 +58,7 @@ int main(){
     count_of_nodes(head);
     free_nodes(head);
 
-   
-
+    return 0;
 }
 void print_nodes(student *head){
     if(head == NULL){
