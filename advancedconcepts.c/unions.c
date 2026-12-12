@@ -73,7 +73,7 @@ void count_of_nodes(student *head){
     }
     int count = 0;
     student *ptr = head;
-    while(head != NULL){
+    while(ptr != NULL){
         count++;
         ptr = ptr->next;
     }
