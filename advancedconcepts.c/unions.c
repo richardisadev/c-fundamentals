@@ -30,5 +30,10 @@ int main(){
     head->isFullTime = true;
     head->next = NULL;
 
-    //
+    //let us now move on to create our second node 
+    //we will create anoter pointer to store the memory address of that node
+    //we will also use the pointer to access the node and store values inside the memory allocated to that pointer
+
+    student *current = malloc(sizeof(student));
+    stud
 }
