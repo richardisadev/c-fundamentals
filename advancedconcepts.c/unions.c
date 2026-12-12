@@ -52,6 +52,7 @@ int main(){
 
     head->next->next->next= current;
     print_nodes(head);
+    count_of_nodes(head);
 
 }
 void print_nodes(student *head){
@@ -70,5 +71,11 @@ void count_of_nodes(student *head){
     if(head == NULL){
         printf("This node is empty");
     }
-    
+    int count = 0;
+    student *ptr = head;
+    while(head != NULL){
+        count++;
+        ptr = ptr->next;
+    }
+    printf("The total number of nodes is %d\n", count);
 }
