@@ -17,7 +17,7 @@ void print_nodes(student *head);
 
 int main(){
 
-    student *head = malloc(sizeof(student));
+    student *head =malloc(sizeof(student));
     
     strcpy(head->name, " Richard");
     head->age = 19;
@@ -49,7 +49,7 @@ int main(){
     current->isFullTime = true;
 
     head->next->next->next= current;
-    void print_nodes(head);
+    print_nodes(head);
 
 }
 void print_nodes(student *head){
