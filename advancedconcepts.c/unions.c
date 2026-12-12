@@ -54,6 +54,14 @@ int main(){
     print_nodes(head);
     count_of_nodes(head);
 
+    current = head;
+    while(current != NULL){
+        student *next = current->next;
+        free(current);
+        current = next;
+    }
+    head = NULL; 
+
 }
 void print_nodes(student *head){
     if(head == NULL){
