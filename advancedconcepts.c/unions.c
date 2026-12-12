@@ -55,6 +55,15 @@ int main(){
     head->next->next = current;
     //in the above line of code i have updated the value of the pointer variable to store the memory address of our third node
 
-    
+
+    current = malloc(sizeof(student));
+    strcpy(current->name, "Rick");
+    current->age = 60;
+    current->gpa = 4.1;
+    current->isFullTime = true;
+
+    head->next->next->next= current;
+
+
 
 }
