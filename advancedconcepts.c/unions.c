@@ -16,7 +16,7 @@ typedef struct node{
 void print_nodes(student *head);
 void count_of_nodes(student *head);
 void free_nodes(student *head);
-
+void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime);
 int main(){
 
     student *head =malloc(sizeof(student));
@@ -54,6 +54,8 @@ int main(){
     current->next = NULL;
 
     head->next->next->next= current;
+
+    add_at_end(head,"Eve", 28, 3.9, false);
     print_nodes(head);
     count_of_nodes(head);
     free_nodes(head);
@@ -93,4 +95,22 @@ void free_nodes(student *head){
         current = next;
     }
     head = NULL; 
+}
+void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime){
+    student *ptr;
+    student *temp = (student *)malloc(sizeof(student));
+
+    strcpy(temp->name, "name");
+    temp->age = age;
+    temp->gpa = gpa;
+    temp->isFullTime = isFullTime;
+
+    ptr = head;
+    while(ptr->next != NULL){
+        ptr = ptr->next;
+    }
+    ptr->next = temp;
+
+    
+    
 }
