@@ -11,6 +11,11 @@ typedef struct node{
     struct node *next;
 }student;
 
+
+void print_nodes(student *head);
+void count_of_nodes(student *head);
+void free_nodes(student *head);
+
 int main(){
 
     student *head = (student *)malloc(sizeof(student));
@@ -39,5 +44,19 @@ int main(){
 
     head->next->next = current;
 
+    print_nodes(head);
 
+}
+void print_nodes(student *head){
+
+    if(head == NULL){
+        printf("This node is empty\n");
+    }
+
+    student *ptr = head;
+    while(ptr != NULL){
+        printf("NAME: %s\nAGE: %d\nGPA: %.2f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "YES" : "NO");
+        printf("\n");
+    }
+    ptr = ptr->next;
 }
