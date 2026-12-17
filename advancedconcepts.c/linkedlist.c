@@ -45,6 +45,7 @@ int main(){
     head->next->next = current;
 
     print_nodes(head);
+    count_of_nodes(head);
 
 }
 void print_nodes(student *head){
@@ -57,6 +58,33 @@ void print_nodes(student *head){
     while(ptr != NULL){
         printf("NAME: %s\nAGE: %d\nGPA: %.2f\nFULLTIME: %s\n", ptr->name, ptr->age, ptr->gpa, (ptr->isFullTime) ? "YES" : "NO");
         printf("\n");
+        ptr = ptr->next;
     }
-    ptr = ptr->next;
+    
+}
+void count_of_nodes(student *head){
+
+    if(head == NULL){
+        printf("This node is empty");
+    }
+
+    student *ptr = head;
+    int count = 0;
+    while(ptr != NULL){
+        count++;
+        ptr = ptr->next;
+    } 
+    printf("Total number of nodes: %d\n", count);
+}
+void free_nodes(student *head){
+
+    student *current;
+    current = head;
+
+    while(current != NULL){
+        student *next = current->next;
+        free(current);
+        current = next;
+    }
+    head = NULL;
 }
