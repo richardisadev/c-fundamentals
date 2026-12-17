@@ -47,6 +47,8 @@ int main(){
 
     print_nodes(head);
     count_of_nodes(head);
+    free_nodes(head);
+    add_at_end(head, "Tiffany", 19, 4.2, true);
 
 }
 void print_nodes(student *head){
@@ -91,5 +93,20 @@ void free_nodes(student *head){
 }
 
 void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime){
-    
+
+    student *ptr = head;
+
+    student *temp = (student *)malloc(sizeof(student));
+    strcpy(temp->name, "Tiffany");
+    temp->age = 19;
+    temp->gpa = 4.2;
+    temp->isFullTime = true;
+    temp->next = NULL;
+
+    while(ptr->next != NULL){
+        ptr = ptr->next;
+    }
+    ptr->next = temp;
+
+
 }
