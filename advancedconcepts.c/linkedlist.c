@@ -47,8 +47,8 @@ int main(){
 
     print_nodes(head);
     count_of_nodes(head);
-    free_nodes(head);
     add_at_end(head, "Tiffany", 19, 4.2, true);
+    free_nodes(head);
 
 }
 void print_nodes(student *head){
@@ -102,7 +102,7 @@ void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTim
     temp->gpa = 4.2;
     temp->isFullTime = true;
     temp->next = NULL;
-
+    ptr = head; 
     while(ptr->next != NULL){
         ptr = ptr->next;
     }
