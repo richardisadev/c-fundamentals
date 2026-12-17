@@ -15,6 +15,7 @@ typedef struct node{
 void print_nodes(student *head);
 void count_of_nodes(student *head);
 void free_nodes(student *head);
+void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime);
 
 int main(){
 
@@ -87,4 +88,8 @@ void free_nodes(student *head){
         current = next;
     }
     head = NULL;
+}
+
+void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime){
+    
 }
