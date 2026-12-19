@@ -91,7 +91,7 @@ void free_nodes(student *head){
     head = NULL;
 }
 
-void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime){
+void   add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime){
 
     student *temp =(student *)malloc(sizeof(student));
     student *ptr = head;
