@@ -68,8 +68,7 @@ void count_of_nodes(student *head){
 
     if(head == NULL){
         printf("This node is empty");
-    }
-
+    }                                                     
     student *ptr = head;
     int count = 0;
     while(ptr != NULL){
