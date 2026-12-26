@@ -15,36 +15,16 @@ typedef struct node{
 void print_nodes(student *head);
 void count_of_nodes(student *head);
 void free_nodes(student *head);
-void add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime);
+student *add_at_end(student *head, const char *name, int age, float gpa, bool isFullTime);
 
 int main(){
 
-    student *head = (student *)malloc(sizeof(student));
-    strcpy(head->name, "Richard");
-    head->age = 19;
-    head->gpa = 4.2;
-    head->isFullTime = true;
-    head->next = NULL;
+    student *head = NULL;
 
-
-    student *current = (student *)malloc(sizeof(student));
-    strcpy(current->name, "Meghan");
-    current->age = 17;
-    current->gpa = 4.5;
-    current->isFullTime = false;
-    current->next = NULL;
-
-    head->next = current;
-
-    current = (student *)malloc(sizeof(student));
-    strcpy(current->name, "Wangechi");
-    current->age = 18;
-    current->gpa = 4.3;
-    current->isFullTime = true;
-    current->next = NULL;
-
-    head->next->next = current;
-    add_at_end(head, "Tiffany", 19, 4.2, true);
+    head = add_at_end(head, "Richard", 19, 4.2, true);
+    head = add_at_end(head, "Meghan", 17, 4.5, false);
+    head = add_at_end(head, "Wangechi", 18, 4.3, true);
+    head = add_at_end(head, "Tiffany", 19, 4.2, true);
     print_nodes(head);
     count_of_nodes(head);
     free_nodes(head);
@@ -90,19 +70,29 @@ void free_nodes(student *head){
     head = NULL;
 }
 
-void   add_at_end(student *head, char name[50], int age, float gpa, bool isFullTime){
+student *add_at_end(student *head, const char *name, int age, float gpa, bool isFullTime){
 
-    student *temp =(student *)malloc(sizeof(student));
-    student *ptr = head;
+    student *temp = (student *)malloc(sizeof(student));
+    if(temp == NULL){
+        printf("Memory allocation failed\n");
+        return head;
+    }
 
-    strcpy(temp->name, "Tiffany");
-    temp->age = 19;
-    temp->gpa = 4.2;
-    temp->isFullTime = true;
+    strncpy(temp->name, name, sizeof(temp->name) - 1);
+    temp->name[sizeof(temp->name) - 1] = '\0';
+    temp->age = age;
+    temp->gpa = gpa;
+    temp->isFullTime = isFullTime;
     temp->next = NULL;
 
+    if(head == NULL){
+        return temp;
+    }
+
+    student *ptr = head;
     while(ptr->next != NULL){
         ptr = ptr->next;
     }
     ptr->next = temp;
+    return head;
 }

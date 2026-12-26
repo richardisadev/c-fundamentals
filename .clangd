@@ -1,0 +1,9 @@
+CompileFlags:
+  Add:
+    - --target=i686-w64-windows-gnu
+    - -isystem
+    - c:/mingw/lib/gcc/mingw32/6.3.0/include
+    - -isystem
+    - c:/mingw/include
+    - -isystem
+    - c:/mingw/lib/gcc/mingw32/6.3.0/include-fixed
